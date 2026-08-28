@@ -39,4 +39,4 @@ async def dog(ctx):
     image_url = get_dog_image_url()
     await ctx.send(image_url)
 
-bot.run("MTU0MDE3NDQ5MTc5NDAxNDI3OQ.G8W7UF.D0AiBm7pjYKzsuL-EKy1A1_Q_4n-YOaOsPGXwU")
+bot.run("Token")
